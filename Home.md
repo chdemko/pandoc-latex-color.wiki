@@ -1,1 +1,29 @@
-Welcome to the pandoc-latex-color wiki!
+Explanation
+-----------
+
+In the metadata block, specific set of classes can be defined to specify the color for `span`, and `div` elements.
+
+The metadata block add information using the `pandoc-latex-color` entry by a list of definitions:
+
+~~~
+pandoc-latex-color:
+  - classes: [important]
+    color: red
+~~~
+
+The metadata block above is used to set the color:
+
+* to `red` for `span`, and `div` elements that have the `important` class;
+
+The color specified must be a valid [X11 color name](https://www.w3.org/TR/css-color-3/#svg-color).
+
+It's also possible to set a specific LaTeX color using the `latex-color` attribute.
+
+Example
+-------
+
+Demonstration: Using [pandoc-latex-color-sample.txt] as input gives output file in [pdf].
+
+[pandoc-latex-color-sample.txt]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-color/images/pandoc-latex-color-sample.txt
+[pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-color/images/pandoc-latex-color-sample.pdf
+

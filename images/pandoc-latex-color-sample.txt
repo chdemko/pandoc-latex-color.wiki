@@ -1,0 +1,12 @@
+---
+pandoc-latex-color:
+  - classes: [important]
+    color: red
+---
+
+::: important ::::::
+This is important content
+::::::::::::::::::::
+
+This is normal content, [warning content]{latex-color=orange} and [important content]{.important}.
+

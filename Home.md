@@ -5,19 +5,18 @@ In the metadata block, specific set of classes can be defined to specify the col
 
 The metadata block add information using the `pandoc-latex-color` entry by a list of definitions:
 
-~~~
+~~~markdown
 pandoc-latex-color:
   - classes: [important]
     color: red
+    bgcolor: blue
 ~~~
 
-The metadata block above is used to set the color:
+The metadata block above is used to set the color to `red` and the background color to `blue` for `span`, and `div` elements that have the `important` class.
 
-* to `red` for `span`, and `div` elements that have the `important` class;
+The specified colors must be a valid [X11 color name](https://www.w3.org/TR/css-color-3/#svg-color).
 
-The color specified must be a valid [X11 color name](https://www.w3.org/TR/css-color-3/#svg-color).
-
-It's also possible to set a specific LaTeX color using the `latex-color` attribute.
+It's also possible to set a specific LaTeX color or a specific background color using the `latex-color` or the `latex-bgcolor` attributes.
 
 Example
 -------
